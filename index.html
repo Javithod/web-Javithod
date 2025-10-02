@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nombre del Amigo - Servicios Profesionales</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <h1>Nombre del Amigo</h1>
+      <p>Soluciones profesionales que hacen crecer tu negocio</p>
+      <nav>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="sobre-mi" class="container">
+    <div class="section-content">
+      <h2>Sobre mí</h2>
+      <p>Hola, soy [Nombre del Amigo], autónomo especializado en [tu especialidad]. Mi objetivo es ofrecer servicios adaptados a tus necesidades, con profesionalidad y cercanía.</p>
+    </div>
+  </section>
+
+  <section id="servicios" class="container">
+    <h2>Servicios</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <i class="fas fa-briefcase fa-3x"></i>
+        <h3>Servicio 1</h3>
+        <p>Descripción breve del servicio 1.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-chart-line fa-3x"></i>
+        <h3>Servicio 2</h3>
+        <p>Descripción breve del servicio 2.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-handshake fa-3x"></i>
+        <h3>Servicio 3</h3>
+        <p>Descripción breve del servicio 3.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="container contact-section">
+    <h2>Contacto</h2>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <label for="name">Nombre:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Mensaje:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Nombre del Amigo. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
